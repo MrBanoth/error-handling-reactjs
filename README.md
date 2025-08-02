@@ -1,0 +1,2 @@
+Assignment
+Task: 1. Implement login API, if success, read token and display in UI. 2. Implement try-catch and turnoff your wifi and try login and display that error message URL: https://api.softwareschool.co/auth/login , method: post, data type: json
